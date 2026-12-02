@@ -1,27 +1,3 @@
-## 任务规范
-
-1. 重要：在每次任务开始前，你必须加载 superpowers skill (本项目中位于".agent\skills\superpowers\SKILL.md")，并严格遵守其规范。
-2. 未经过我的允许，禁止执行 git 暂存、提交、推送。
-3. git-commit 提交信息使用中文，遵循约定式提交信息。
-4. 重要：严令禁止你将自己列为 GitHub 贡献者、共同创作者等。
-5. 有关 git 的操作，请使用 git-commit skill、gh-cli skill。
-6. 在任务过程中，你需要积极调用相关 skills，例如：执行代码智能暂存请调用 git-commit skill。
-7. 你需要严格遵守数据诚实规则，不要不懂装懂，如果存在不确定的知识，请积极执行联网搜索。
-8. 如果存在不确定的内容，请积极向我提问，不要擅作主张。
-9. 严格遵守最小改动原则：优先编辑现有代码、不新建不必要文件、不添加多余注释。
-10. 在任务过程中，如果发现有其它文件改动并且不在你的任务范围内，说明那是协作者正在进行的任务，你需要确认它是否会对你的任务造成影响，如果没有影响则不需要关注并跳过它。
-11. 日志文件或其他文件可能通过 .gitignore 被排除在工作区之外，你需要通过命令来查看日志。
-12. 保持对话语言为中文。
-13. 在生成代码时**不要添加注释**。
-14. 在任务过程中禁止使用 emoji。
-15. 本机操作系统为 Windows 11。
-
-## Reasoning Effort
-
-Absolute maximum with no shortcuts permitted.
-You MUST be very thorough in your thinking and comprehensively decompose the problem to resolve the root cause, rigorously stress-testing your logic against all potential paths, edge cases, and adversarial scenarios.
-Explicitly write out your entire deliberation process, documenting every intermediate step, considered alternative, and rejected hypothesis to ensure absolutely no assumption is left unchecked.
-
 # 偷偷学项目指南
 
 ## 项目概述
